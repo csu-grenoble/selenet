@@ -103,5 +103,15 @@
         "program_url": "https://en.wikipedia.org/wiki/Commercial_Lunar_Payload_Services",
         "latitude": 18.56,
         "longitude": 61.81
+    },
+    {
+        "text": "Tranquillitatis_Base",
+        "description": "Lunar Base @ Mare Tranquillitatis Pit",
+        "url": "https://en.wikipedia.org/wiki/Mare_Tranquillitatis_pit",
+        "program": "Candidate",
+        "latitude": 8.3355,
+        "longitude": 33.222
     }
 ]
+
+
